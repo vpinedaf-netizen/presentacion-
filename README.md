@@ -4,13 +4,13 @@
 
 | Campo | Detalle |
 |-------|---------|
-| Nombre | `Edinson Mauricio Mendoza` |
+| Nombre | `Veronica Pineda Florez` |
 | Universidad | `Universidad Popular del Cesar seccional Aguachica` |
 | Carrera | `Ingenieria en Sistemas / Informatica / etc.` |
 | Semestre | `6to semestre` |
-| Edad | `22 anios` |
-| Correo | `tucorreo@universidad.edu` |
-| GitHub | `@tu-usuario` |
+| Edad | `20 anios` |
+| Correo | `vpinedaf@unicesar.edu.co` |
+| GitHub | `@vpinedaf-internauta` |
 | LinkedIn | `linkedin.com/in/tu-perfil` |
 
 ## Habilidades tecnicas
