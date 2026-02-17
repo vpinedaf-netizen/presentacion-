@@ -7,7 +7,7 @@
 | Nombre | `Veronica Pineda Florez` |
 | Universidad | `Universidad Popular del Cesar seccional Aguachica` |
 | Carrera | `Ingenieria en Sistemas / Informatica / etc.` |
-| Semestre | `6to semestre` |
+| Semestre | `4to semestre` |
 | Edad | `20 anios` |
 | Correo | `vpinedaf@unicesar.edu.co` |
 | GitHub | `@vpinedaf-internauta` |
