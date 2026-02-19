@@ -8,9 +8,9 @@
 | Universidad | `Universidad Popular del Cesar seccional Aguachica` |
 | Carrera | `Ingenieria en Sistemas` |
 | Semestre | `4to semestre` |
-| Edad | `20 anios` |
+| Edad | `20 años` |
 | Correo | `vpinedaf@unicesar.edu.co` |
-| GitHub | `@vpinedaf-internauta` |
+| GitHub | `@vpinedaf-netizen` |
 | LinkedIn | `Sin Perfil` |
 
 ## Habilidades tecnicas
