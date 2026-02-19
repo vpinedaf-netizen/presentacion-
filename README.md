@@ -6,44 +6,45 @@
 |-------|---------|
 | Nombre | `Veronica Pineda Florez` |
 | Universidad | `Universidad Popular del Cesar seccional Aguachica` |
-| Carrera | `Ingenieria en Sistemas / Informatica / etc.` |
+| Carrera | `Ingenieria en Sistemas` |
 | Semestre | `4to semestre` |
 | Edad | `20 anios` |
 | Correo | `vpinedaf@unicesar.edu.co` |
 | GitHub | `@vpinedaf-internauta` |
-| LinkedIn | `linkedin.com/in/tu-perfil` |
+| LinkedIn | `Sin Perfil` |
 
 ## Habilidades tecnicas
 
 **Lenguajes:**
-`Python` `JavaScript` `Java` `C++`
+`Python` `Java` `C#`
 
 **Frameworks y herramientas:**
-`React` `Node.js` `Git` `Docker`
+``
 
 **Bases de datos:**
-`MySQL` `MongoDB`
+`Sin experiencia`
 
 ## Proyectos destacados
 
 | Proyecto | Descripcion | Tecnologias |
 |----------|-------------|-------------|
-| Sistema de gestion estudiantil | App web para administrar notas y horarios | React, Node.js, MongoDB |
-| Chatbot universitario | Bot de asistencia para dudas frecuentes | Python, NLP |
-| App de tareas | Aplicacion movil para organizar tareas | Flutter, Firebase |
+| Sistema de gestion de citas | Software para administrar citas de hospitales |Python |
+| Software para Calculo Multivariable  | Herramienta digital para la solucion de ecuaciones de gradientes y derivadas direccionales en espacios-N | Matlab |
+| Software de Inversion | prototipo de un software para invertir  | Java |
+| Video Juego | Video Juego en 2D   | Unity y C# |
 
 ## Actualmente aprendiendo
 
-- Cloud Computing (AWS / Azure)
+- Estructura de Datos 
 - Inteligencia Artificial
-- DevOps y CI/CD
+
 
 ## Intereses
 
 - Desarrollo web y movil
 - Ciencia de datos
-- Open source
-- Hackathons y competencias de programacion
+- Diseños de paginas web y movil
+
 
 ## Estadisticas de GitHub
 
